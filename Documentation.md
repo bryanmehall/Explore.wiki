@@ -11,9 +11,9 @@
 ## Structure
 ###Primitives
 The objects lowest in the hierarchy need to connect with javascript so they can be stored and manipulated by the user. Let's look at a few examples:
-*integer primitive
-*text primitive
-*addition primitive
+* integer primitive
+* text primitive
+* addition primitive
 
 ###Attributes
 ###Serialization
