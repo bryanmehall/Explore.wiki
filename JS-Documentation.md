@@ -17,7 +17,7 @@ A general discussion of object structure can be found [here.](https://github.com
 
 
 #Primitives
-##Primitive Structure
+##Methods
 
 ##List of Primitives
 
