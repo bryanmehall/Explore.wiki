@@ -1,5 +1,4 @@
 # App
-##Structure
 ##Methods
 * synchronous create object
 * asynchronous create object
@@ -8,11 +7,7 @@
 * deselect object
 
 #Object
-## Structure
-
-###Attributes
-###Serialization
-
+A general discussion of object structure can be found
 ## Methods
 * replace object
 * delete object
