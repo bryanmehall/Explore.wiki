@@ -1,7 +1,8 @@
 # App
 ##Methods
 * [synchronousCreateObject](https://github.com/bryanmehall/Explore/wiki/synchronousCreateObject)
-* asynchronous create object
+* [synchronousCreateInstance] (https://github.com/bryanmehall/Explore/wiki/synchronnousCreateInstance)
+* asynchronousCreateObject
 * serialize object
 * select object
 * deselect object
