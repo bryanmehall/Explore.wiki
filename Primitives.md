@@ -4,7 +4,7 @@
 * map
 
 ###Visual Elements
-* text
+* [text](https://github.com/bryanmehall/Explore/wiki/primitive:text)
 * line
 * path
 * circle
