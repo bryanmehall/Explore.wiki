@@ -1,3 +1,5 @@
+# Description
+Basic text display element
 # Object Attributes
 ## Required
 * **childElements** type = text, string
