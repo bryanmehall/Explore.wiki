@@ -1,7 +1,6 @@
 # Description
-Basic text display element
+string storage element
 # Object Attributes
 ## Required
-
 
 ## Optional
