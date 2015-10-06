@@ -12,9 +12,9 @@ A general discussion of object structure can be found [here.](https://github.com
 ## Methods
 * replace
 * delete
+* findAttributeByType
 * addAttribute
 * removeAttribute
-* setAttribute
 * addAttributeValue
 * removeAttributevalue
 * setAttributeValue
